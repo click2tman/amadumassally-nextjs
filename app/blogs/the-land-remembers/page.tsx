@@ -32,32 +32,42 @@ export default function BlogPost() {
       {/* Article Content */}
       <article className="py-20 px-6">
         <div className="max-w-3xl mx-auto prose prose-lg">
-          <p className="lead text-xl text-foreground/90">
-            The Sea Islands of South Carolina and Georgia are more than geographical locations—they are living repositories of memory, culture, and heritage.
+          <p className="lead text-xl text-foreground/90 font-semibold italic">
+            Land is not just dirt — it is archive.
           </p>
 
           <p>
-            Walk through the marshlands and maritime forests of the Sea Islands, and you walk through history. The landscape itself tells stories: of rice fields cultivated with West African agricultural knowledge, of hidden meeting places where enslaved people gathered, of communities that formed and persevered against all odds.
+            The land remembers what we forget. It remembers the footpaths carved by bare feet long before the plantations. It remembers the whisper of praise songs that rose in the dark when freedom was still a rumor. It remembers the pain and the planting, the weeping and the waiting. When we walk the Lowcountry&apos;s marshes today, we walk through layers of memory — a geography of endurance. The sweetgrass, the tides, the rice fields — all speak a language older than any deed. These landscapes are not merely scenic backdrops. They are archives, storing centuries of struggle, skill, and survival.
           </p>
 
-          <h2 className="font-display text-3xl font-bold mt-12 mb-6">Sacred Ground</h2>
+          <h2 className="font-display text-3xl font-bold mt-12 mb-6">The Land as Witness</h2>
 
           <p>
-            For the Gullah Geechee people, these islands are ancestral lands imbued with spiritual significance. Every tidal creek, every live oak draped in Spanish moss, every plot of land cultivated over generations carries the imprint of those who came before.
+            On Hilton Head, the live oaks still twist like arms raised in prayer. At Harris Neck, Georgia, the descendants of the displaced still fight to reclaim their ancestral acres, taken during World War II for a military airfield that was never returned. Each lawsuit and community meeting there is more than a legal process — it is a spiritual one. It is an argument between memory and forgetting. The same soil that once bore the weight of bondage now carries the seeds of reclamation. When descendants stand on that land, the ground does not see ownership papers; it recognizes bloodlines. Every storm and harvest rewrites the archive, reminding us that memory is alive.
           </p>
 
+          <h2 className="font-display text-3xl font-bold mt-12 mb-6">Across the Atlantic The Other Shore Remembers Too</h2>
+
           <p>
-            The relative isolation of the Sea Islands allowed Gullah Geechee culture to develop and flourish in ways that were not possible in other regions. Language patterns, spiritual practices, crafts, music, and foodways all retained stronger connections to West African roots while also adapting to new circumstances.
+            Far away, in Sierra Leone&apos;s Sherbro River and Bunce Island called Bensali by locals — the land bears a similar ache. The mangroves grip rusted cannons, and the tide carries shells across the graves of unnamed ancestors. Yet when descendants from the Carolinas and Georgia visit and pour libation, something ancient stirs. The Atlantic is not just a barrier; it is a bridge that connects memory to itself. In 1989, when the first Gullah delegation stepped onto that island, they sang: &quot;We bring Sankofa… the circle is now complete.&quot; That song wasn&apos;t for ceremony. It was for the land a calling to reopen dialogue with the soil that birthed them. The earth listened. The circle began to close.
           </p>
 
-          <h2 className="font-display text-3xl font-bold mt-12 mb-6">Preservation and Challenge</h2>
+          <h2 className="font-display text-3xl font-bold mt-12 mb-6">Land as Archive, Land as Heirloom</h2>
 
           <p>
-            Today, the Gullah Geechee community faces new challenges. Development pressures, rising property values, and climate change all threaten both the physical landscape and the cultural heritage it supports. The struggle to preserve Gullah Geechee lands and traditions continues.
+            We live in a culture that sees land as commodity something to own, sell, or fence. But to the ancestors, land was kin. To lose it was to lose language, to lose rhythm, to lose place in the great conversation of being. That is why the fight for Harris Neck, Sapelo Island, and St. Helena is not nostalgia — it is continuity. On St. Helena Island, elders still say, &quot;Dis land don&apos; belong to we — we belong to dis land.&quot; That statement reverses everything Western law taught about ownership. It means that the earth itself has memory, and we are simply its stewards for a brief moment.
           </p>
 
+          <h2 className="font-display text-3xl font-bold mt-12 mb-6">The Proof Is in the Soil</h2>
+
           <p>
-            Yet the land remembers, and through its memory, it teaches. By preserving these landscapes and the stories they hold, we ensure that future generations can connect with this unique heritage and understand its significance in the larger American story.
+            Science now confirms what oral tradition always knew. Soil samples from old rice fields still carry the same grain DNA as the upland varieties from the Upper Guinea Coast. The patterns of irrigation mirror Mende and Temne systems in Sierra Leone&apos;s inland swamps. The knowledge crossed the ocean, buried in bodies but not erased. The land on both sides of the Atlantic tells a continuous story.
+          </p>
+
+          <h2 className="font-display text-3xl font-bold mt-12 mb-6">The Work of Re-rooting</h2>
+
+          <p>
+            To stand on ancestral land whether Port Royal, Beaufort, or Bunce Island — is to feel time collapse. The question isn&apos;t just Who were they? but Who are we becoming because they endured? Preservation without participation is just storage. True remembrance demands re-rooting — working the land again, reviving the language, rebuilding what was scattered. The hush that once hid our prayers must now guide our plans. When we return to the land with awareness, we turn memorial into movement. That&apos;s what A Coven of Heirs is about — not simply remembering the past but entering into covenant with it.
           </p>
 
           <div className="not-prose mt-12 p-8 bg-gray-50 rounded-2xl border border-gray-200">

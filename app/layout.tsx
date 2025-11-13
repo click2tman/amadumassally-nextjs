@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Inter, Plus_Jakarta_Sans, Cormorant_Garamond } from "next/font/google";
 import Navigation from "./components/Navigation";
+import Footer from "@/components/Footer";
 import "./globals.css";
 
 const playfairDisplay = Playfair_Display({
@@ -46,6 +47,7 @@ export default function RootLayout({
       >
         <Navigation />
         {children}
+        <Footer />
       </body>
     </html>
   );

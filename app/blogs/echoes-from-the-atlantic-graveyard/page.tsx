@@ -32,32 +32,42 @@ export default function BlogPost() {
       {/* Article Content */}
       <article className="py-20 px-6">
         <div className="max-w-3xl mx-auto prose prose-lg">
-          <p className="lead text-xl text-foreground/90">
-            The Atlantic Ocean holds within its depths the largest unmarked graveyard in human history—a testament to one of humanity's darkest chapters.
+          <p className="lead text-xl text-foreground/90 font-semibold italic">
+            The ocean is a graveyard, but also a mirror.
           </p>
 
           <p>
-            An estimated 12 to 15 million Africans were forcibly transported across the Atlantic during the transatlantic slave trade. Of these, approximately 2 million did not survive the journey known as the Middle Passage. Their bodies rest in waters that have become both a graveyard and a memorial.
+            The ocean does not forget. It moves with memory wave after wave, carrying the whispers of those who never reached shore. Between the Rice Coast and the Carolinas, it holds a history written not in ink, but in salt and sorrow. The Atlantic was once called a &quot;Middle Passage,&quot; but that phrase hides more than it reveals. This was no passage — it was a crossing of rupture and resilience. For millions, the ocean was both grave and genesis, ending one story and beginning another.
           </p>
 
-          <h2 className="font-display text-3xl font-bold mt-12 mb-6">The Middle Passage</h2>
+          <h2 className="font-display text-3xl font-bold mt-12 mb-6">The Graveyard We Sail Over</h2>
 
           <p>
-            The journey across the Atlantic was characterized by unimaginable suffering. Enslaved Africans were packed into the holds of ships in conditions that defied human dignity. Disease, malnutrition, and despair claimed countless lives during voyages that could last months.
+            Every mile of ocean between Sierra Leone and South Carolina is haunted by the names we cannot know. Ships like The Hare, The Andromache, and The Chance left from Bunce Island, carrying cargo they called &quot;prime slaves.&quot; Yet the manifests record how many &quot;perished at sea,&quot; reducing lives to loss counts. But what the ledgers call waste, the ocean calls witness. The waves still carry their echoes. On quiet days at Bunce Island, when the tide recedes, villagers say they hear faint voices — a murmur like song. Some call it superstition. Others call it sound memory. Either way, it is history refusing to drown.
           </p>
 
+          <h2 className="font-display text-3xl font-bold mt-12 mb-6">Libation as Testimony</h2>
+
           <p>
-            Yet even in these darkest moments, humanity persisted. Accounts tell of songs sung in darkness, of solidarity formed in suffering, of resistance both subtle and overt. The survival of millions through this ordeal speaks to a resilience that would become a hallmark of African American culture.
+            When we pour libation water to water we are not performing a ritual of mourning. We are reopening a courtroom. The act itself is declaration: We remember, and therefore you remain. In Port Royal, South Carolina, I have poured libation three times — not out of habit, but as conversation. Each time, I learned something new. The last time, I discovered that a ship named Chance landed there in 1800 with 58 captives from Sierra Leone. It was as if the water had been waiting to speak. That is how remembrance works. It waits for the living to ask the right question.
           </p>
 
-          <h2 className="font-display text-3xl font-bold mt-12 mb-6">Remembrance and Honor</h2>
+          <h2 className="font-display text-3xl font-bold mt-12 mb-6">The Ocean as Mirror</h2>
 
           <p>
-            To remember the Middle Passage is not merely to recount historical facts—it is to honor the lives lost, to acknowledge the trauma inflicted, and to recognize the strength of those who survived. The Gullah Geechee people carry within their cultural DNA the memory of this crossing and the determination to ensure these stories are never forgotten.
+            If the land holds the bones, the ocean holds the breath. Its surface reflects us — descendants of those who survived, inheritors of both trauma and tenacity. To stare at that water is to meet one&apos;s own reflection and realize how much of our DNA is salt. Across centuries, communities on both sides of the Atlantic have reclaimed that space as sacred ground. In Sierra Leone, the women of Senehun Ngola sing the Mende funeral song that once resurfaced in Georgia. In the Carolinas, Gullah elders sing spirituals whose rhythms recall the same West African cadences. Two continents, one call-and-response. The Atlantic isn&apos;t dividing us. It&apos;s rehearsing us teaching the next generation how to remember across distance.
           </p>
 
+          <h2 className="font-display text-3xl font-bold mt-12 mb-6">The Science of Remembrance</h2>
+
           <p>
-            The echoes from the Atlantic graveyard remind us of our obligation to preserve these narratives, to educate future generations, and to work toward a world where such atrocities can never be repeated.
+            Historians once said the ocean erased everything. But research and sonar now reveal traces — the outlines of wrecked ships, chains fused by salt, ballast stones from Bunce Island still lying on the seabed. Archaeologists call them artifacts. I call them ancestors. These submerged sites are more than relics of commerce. They are underwater archives of African genius — people who carried languages, technologies, and faith across terror and made something new in the New World. When we teach history, we must stop at the shoreline and look seaward too. The story does not end on land.
+          </p>
+
+          <h2 className="font-display text-3xl font-bold mt-12 mb-6">Libation, Not Lament</h2>
+
+          <p>
+            We pour not only to grieve, but to give thanks — because those who didn&apos;t survive gave us the gift of purpose. Their silence birthed our sound. Their crossing birthed a people who refused to vanish. So when the Gullah Geechee descendants stand at water&apos;s edge and whisper, &quot;We remember,&quot; the Atlantic listens. It returns the echo. The libation ripples outward, carrying word to the other side — to Bensali, to Senehun, to every shore where ancestors wait to be acknowledged.
           </p>
 
           <div className="not-prose mt-12 p-8 bg-gray-50 rounded-2xl border border-gray-200">
