@@ -25,7 +25,7 @@ export default function About() {
 
         <div className="relative z-10 text-center text-white px-6 max-w-4xl mx-auto">
           <h1 className="font-display text-[clamp(2rem,5vw,3.5rem)] font-bold mb-4">
-            Repairer of the Breach, Connector of Diasporas
+            Amadu Massally - Repairer of the Breach, Connector of Diasporas
           </h1>
         </div>
       </section>
