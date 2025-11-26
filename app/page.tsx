@@ -23,7 +23,7 @@ export default function Home() {
             </h1>
             <div className="mt-2 h-[2px] w-24 sm:w-32 md:w-40 mx-auto bg-white/80 rounded-full"></div>
             <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs sm:text-sm text-white/90 backdrop-blur">
-              <span className="inline-block h-2 w-2 rounded-full bg-white/90"></span>
+    
               A living archive of memory & rhythm
             </div>
             <h2 className="mt-8 text-white font-display leading-tight text-[clamp(2rem,6vw,4rem)]">
@@ -46,7 +46,7 @@ export default function Home() {
                 </span>
               </Link>
               <Link
-                href="/books"
+                href="https://www.amazon.com/Gambozos-Storytelling-Through-Diaspora-Scavengers/dp/B0FP357D39"
                 className="group inline-flex items-center justify-center rounded-xl bg-[#0A1A4F] px-6 py-3 text-sm md:text-base font-medium text-white shadow-[0_10px_28px_rgba(10,26,79,0.35)] ring-1 ring-white/10 transition hover:bg-[#0B205E] hover:shadow-[0_16px_38px_rgba(10,26,79,0.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
               >
                 Buy Now
@@ -120,7 +120,7 @@ export default function Home() {
                   Rating coming soon
                 </p>
                 <div className="mt-5 flex flex-wrap justify-center gap-3">
-                  <Link href="/books">
+                  <Link href="/contact">
                     <button
                       type="button"
                       className="inline-flex items-center justify-center rounded-xl bg-[#0A1A4F] px-5 py-2.5 text-sm md:text-base font-medium text-white shadow-[0_10px_28px_rgba(10,26,79,0.35)] ring-1 ring-white/10 transition hover:bg-[#0B205E] hover:shadow-[0_16px_38px_rgba(10,26,79,0.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 group"
@@ -178,7 +178,7 @@ export default function Home() {
                   <span className="sr-only">5 out of 5 stars</span>
                 </div>
                 <div className="mt-5 flex flex-wrap justify-center gap-3">
-                  <Link href="/books">
+                  <Link href="https://www.amazon.com/Gambozos-Storytelling-Through-Diaspora-Scavengers/dp/B0FP357D39">
                     <button
                       type="button"
                       className="inline-flex items-center justify-center rounded-xl bg-[#0A1A4F] px-5 py-2.5 text-sm md:text-base font-medium text-white shadow-[0_10px_28px_rgba(10,26,79,0.35)] ring-1 ring-white/10 transition hover:bg-[#0B205E] hover:shadow-[0_16px_38px_rgba(10,26,79,0.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 group"
@@ -234,7 +234,7 @@ export default function Home() {
                   Rating coming soon
                 </p>
                 <div className="mt-5 flex flex-wrap justify-center gap-3">
-                  <Link href="/books">
+                  <Link href="/contact">
                     <button
                       type="button"
                       className="inline-flex items-center justify-center rounded-xl bg-[#0A1A4F] px-5 py-2.5 text-sm md:text-base font-medium text-white shadow-[0_10px_28px_rgba(10,26,79,0.35)] ring-1 ring-white/10 transition hover:bg-[#0B205E] hover:shadow-[0_16px_38px_rgba(10,26,79,0.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 group"
@@ -588,7 +588,7 @@ export default function Home() {
                 Subscribe to Saga Speak
               </Link>
               <Link
-                href="/books"
+                href="https://www.amazon.com/Gambozos-Storytelling-Through-Diaspora-Scavengers/dp/B0FP357D39"
                 className="inline-flex items-center justify-center rounded-full px-6 py-2.5 md:px-7 md:py-3 bg-[#0a1a4f] hover:bg-[#061033] text-white font-medium text-sm md:text-base shadow-md hover:shadow-lg transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
                 tabIndex={0}
               >
